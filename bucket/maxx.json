@@ -1,12 +1,12 @@
 {
-  "version": "0.15.190",
+  "version": "0.15.191",
   "description": "maxx",
   "homepage": "https://github.com/awsl-project/maxx",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/awsl-project/maxx/releases/download/v0.15.190/maxx.exe",
-      "hash": "b0eeee20a220d4e10d0da276b27b717284ae86af3ff6cee87f89b22d8732236a"
+      "url": "https://github.com/awsl-project/maxx/releases/download/v0.15.191/maxx.exe",
+      "hash": "ea1a4c0581e55a57d9b6d72355a6b9163da829b91fd30114a320983dad8c5e7d"
     }
   },
   "bin": "maxx.exe",
